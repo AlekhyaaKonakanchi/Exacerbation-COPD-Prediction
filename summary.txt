@@ -1,0 +1,11 @@
+COPD Exacerbation Risk Prediction – Project Summary
+
+In this project, we aimed to predict the risk level of patients suffering from Chronic Obstructive Pulmonary Disease (COPD) — specifically, whether they are at high risk of experiencing a severe health episode, also called an exacerbation. COPD is a serious, long-term lung condition, and being able to detect which patients are at higher risk helps healthcare professionals take action earlier.
+
+The challenge was that one of the key ways doctors measure COPD severity — the FEV1 test (which checks how much air a person can breathe out) — isn’t always available in all clinics or rural settings. So, instead of relying on FEV1 during prediction, we used it only once at the beginning to label our patients as “high risk” or “low risk” (this became a new column in the data called Exacerbation_Risk). Then, we trained models to try and guess this risk label using only the patient’s symptoms, medical history, and basic vital signs.
+
+We cleaned the data, fixed inconsistent column names, and transformed text into numbers (for example: “Yes” became 1, “No” became 0, or “High” became 2). We also did basic visual analysis to understand trends in the data — such as common symptoms, age groups, and smoking status. Then we selected the most useful features and trained five different machine learning models: Random Forest, Gradient Boosting, Support Vector Machine (SVM), Logistic Regression, and XGBoost. These models learned how to detect patterns that separate high-risk patients from low-risk ones, based purely on things like age, heart rate, BMI, history of depression or heart failure, and smoking habits.
+
+We evaluated the models using accuracy, precision, recall, and ROC AUC scores. Models like SVM and Random Forest performed really well — scoring over 94% accuracy and high AUC values (close to 1), meaning they could predict the risk level very confidently. Logistic Regression and XGBoost also did a good job, with slightly lower scores but still reliable.
+
+In short, our project shows that even when we don’t have access to lung test data, a machine learning model can still accurately predict exacerbation risk using only basic clinical information. This kind of tool can be extremely useful in real-world settings to support early intervention, reduce hospital admissions, and improve patient care.
